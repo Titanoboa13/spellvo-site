@@ -68,13 +68,14 @@
       <!-- ===================== Türkçe ===================== -->
       <article lang="tr">
         <h1>SpellVo verilerini sil</h1>
-        <p class="meta">Uygulama: SpellVo (Android) · Geliştirici: Ergin Şen · <a href="/privacy/">Gizlilik politikası</a></p>
+        <p class="meta">Uygulama: SpellVo (Android) · Geliştirici: Ergin Şen · <a href="/privacy/">Gizlilik politikası</a> · Son güncelleme: 2 Aralık 2026</p>
 
         <div class="card summary deletion">
           <h2>Silme adımları</h2>
           <ol>
             <li><strong>Oyun verilerin</strong> (skorlar, Altın Pati, eşyalar, seriler, ayarlar) yalnızca telefonunda durur. Silmek için telefonunda <strong>Ayarlar → Uygulamalar → SpellVo → Depolama → Verileri temizle</strong>’ye dokun ya da uygulamayı kaldır. Hemen silinir.</li>
             <li><strong>Analitik verilerinin silinmesini istemek için</strong> uygulamada <strong>Ayarlar → Gizlilik → Analitik kimliği</strong>’ni kopyala ve “Analitik verilerimi sil” konulu bir e-postayla <a href="mailto:hello@spellvo.app?subject=Analitik%20verilerimi%20sil&amp;body=Analitik%20kimli%C4%9Fi%3A%20">hello@spellvo.app</a> adresine gönder. Silme talebini en geç 30 gün içinde Google’a iletir, sana yazarız.</li>
+            <li><strong>Kurulum kimliğini kaldırmak için</strong> uygulamanın verilerini temizle ya da uygulamayı kaldır (<a href="#tr-kurulum">4. bölüm</a>).</li>
             <li><strong>Reklam kimliğini sıfırlamak ya da silmek için</strong> telefonunda <strong>Ayarlar → Gizlilik → Reklamlar</strong>’a git.</li>
           </ol>
           <p><a class="button" href="mailto:hello@spellvo.app?subject=Analitik%20verilerimi%20sil&amp;body=Analitik%20kimli%C4%9Fi%3A%20">Analitik verilerimin silinmesini iste</a></p>
@@ -100,18 +101,23 @@
         <p>Analytics’te adın ya da e-postan olmadığı için verilerini yalnızca bu kimlikle bulabiliriz. Kimlik uygulama yeniden kurulunca değişir; uygulamayı kaldırmadan önce kopyalamanı öneririz. Analitik baştan beri kapalıysa silinecek bir şey yoktur.</p>
         <p><strong>Saklama süresi:</strong> silme istemezsen olay verileri Google Analytics’te 14 ay saklanır, sonra otomatik silinir. Kullanıcı düzeyindeki veriler ise uygulamadaki son etkinliğinden sonra 14 ay saklanır; uygulamayı yeniden kullanırsan bu süre baştan başlar. Kimlik bilgisi içermeyen toplu istatistikler (örneğin günlük oyun sayısı) bundan etkilenmez.</p>
 
-        <h2 id="tr-reklam">4. Reklamlar (Google AdMob)</h2>
-        <p>Reklamları Google AdMob gösterir; reklam kimliği gibi reklam verilerini Google işler ve saklar (<a href="/privacy/#tr-reklam">gizlilik politikasının 6. bölümü</a>). Bu verileri biz tutmayız, ama şunları yapabilirsin:</p>
+        <h2 id="tr-kurulum">4. Kurulum kimliği (Google Firebase Remote Config)</h2>
+        <p>Uygulama, reklamların açık olup olmadığını öğrenmek için Firebase’den bir ayar okur. Bunun için Firebase telefonunda rastgele bir <strong>kurulum kimliği</strong> (Firebase installation ID) oluşturur (<a href="/privacy/#tr-analitik">gizlilik politikasının 8. bölümü</a>). Adını ya da e-postanı içermez.</p>
+        <p><strong>Nasıl kaldırılır:</strong> uygulamanın verilerini temizle ya da uygulamayı kaldır. Uygulamayı yeniden açarsan ya da kurarsan yeni bir kimlik oluşur. Google, 270 gün kullanılmayan eski kimliği siler ve ona bağlı verileri silinmesinden sonra 180 gün içinde kaldırır. Hangi kurulum kimliğinin senin olduğunu göremediğimiz için onu e-postayla tek tek silemeyiz. Analitik anahtarını kapatmak bu kimliği kaldırmaz.</p>
+
+        <h2 id="tr-reklam">5. Reklamlar (Google AdMob)</h2>
+        <p>Reklamlar şu anda kapalı; kapalıyken uygulama AdMob’u başlatmaz. Açıkken reklamları Google AdMob gösterir; reklam kimliği gibi reklam verilerini Google işler ve saklar (<a href="/privacy/#tr-reklam">gizlilik politikasının 6. bölümü</a>). Bu verileri biz tutmayız, ama şunları yapabilirsin:</p>
         <ul>
           <li><strong>Reklam kimliğini sil ya da sıfırla:</strong> telefonunda <strong>Ayarlar → Gizlilik → Reklamlar → Reklam kimliğini sil</strong> (ya da <strong>Reklam kimliğini sıfırla</strong>). Eski Android sürümlerinde: <strong>Ayarlar → Google → Reklamlar</strong>. Silinen kimlik yerine uygulamalar yalnızca sıfırlar görür.</li>
           <li><strong>Kişiselleştirilmiş reklam iznin:</strong> Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de uygulamada <strong>Ayarlar → Gizlilik → Gizlilik seçenekleri</strong>’nden değiştir.</li>
           <li><strong>Google’ın araçları:</strong> <a href="https://myadcenter.google.com/" rel="noopener">Reklam Merkezim</a>, <a href="https://myaccount.google.com/data-and-privacy" rel="noopener">Google hesabı: Veri ve gizlilik</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google, hizmetlerini kullanan site ve uygulamalardan gelen bilgileri nasıl kullanır</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google Gizlilik Politikası</a>.</li>
         </ul>
 
-        <h2 id="tr-ozet">5. Ne silinir, ne kalır</h2>
+        <h2 id="tr-ozet">6. Ne silinir, ne kalır</h2>
         <ul>
           <li><strong>Oyun verilerin:</strong> verileri temizleyince ya da uygulamayı kaldırınca hemen ve tamamen silinir; bizde kopyası yoktur.</li>
           <li><strong>Analitik verilerin:</strong> isteğin üzerine silinir (30 gün içinde iletiriz, Google en geç 63 günde siler); istemezsen olay verileri 14 ay, kullanıcı düzeyindeki veriler son etkinliğinden sonra 14 ay geçince kendiliğinden silinir.</li>
+          <li><strong>Kurulum kimliğin:</strong> verileri temizleyince ya da uygulamayı kaldırınca telefonundan silinir; Google’daki eski kimlik 270 gün kullanılmayınca silinir, bağlı veriler sonraki 180 gün içinde kalkar.</li>
           <li><strong>Satın almalar:</strong> Google Play’de Google hesabına bağlı kalır; “Reklamları kaldır” geri yüklenebilir.</li>
           <li><strong>Reklam verileri:</strong> Google’ın kendi saklama kurallarına tabidir; reklam kimliğini telefonundan silebilirsin.</li>
           <li><strong>Bize yazdığın e-posta:</strong> yalnızca isteğini yerine getirmek için kullanılır ve iş bitince gerekmedikçe saklanmaz.</li>
@@ -122,13 +128,14 @@
       <!-- ===================== English ===================== -->
       <article lang="en">
         <h1>Delete your SpellVo data</h1>
-        <p class="meta">App: SpellVo (Android) · Developer: Ergin Şen · <a href="/privacy/">Privacy policy</a></p>
+        <p class="meta">App: SpellVo (Android) · Developer: Ergin Şen · <a href="/privacy/">Privacy policy</a> · Last updated: December 2, 2026</p>
 
         <div class="card summary deletion">
           <h2>How to delete your data</h2>
           <ol>
             <li><strong>Your game data</strong> (scores, Golden Paws, items, streaks, settings) is only on your phone. To delete it, go to your phone’s <strong>Settings → Apps → SpellVo → Storage → Clear data</strong>, or uninstall the app. It is deleted at once.</li>
             <li><strong>To have your analytics data deleted,</strong> copy the <strong>Settings → Privacy → Analytics ID</strong> in the app and email it to <a href="mailto:hello@spellvo.app?subject=Delete%20my%20analytics%20data&amp;body=Analytics%20ID%3A%20">hello@spellvo.app</a> with the subject “Delete my analytics data”. We pass your request to Google within 30 days at the latest and email you.</li>
+            <li><strong>To remove your installation ID,</strong> clear the app’s data or uninstall the app (<a href="#en-installation">section 4</a>).</li>
             <li><strong>To reset or delete your advertising ID,</strong> go to your phone’s <strong>Settings → Privacy → Ads</strong>.</li>
           </ol>
           <p><a class="button" href="mailto:hello@spellvo.app?subject=Delete%20my%20analytics%20data&amp;body=Analytics%20ID%3A%20">Request deletion of my analytics data</a></p>
@@ -154,18 +161,23 @@
         <p>As Analytics holds no name or email, the ID is the only way we can find your data. The ID changes when the app is reinstalled, so copy it before you uninstall. If analytics was off all along, there is nothing to delete.</p>
         <p><strong>Retention:</strong> if you don’t ask for deletion, event data is kept in Google Analytics for 14 months and then deleted automatically. User-level data is kept for 14 months after your last activity in the app; if you use the app again, that period starts over. Aggregated statistics with no identifier (such as games played per day) are not affected.</p>
 
-        <h2 id="en-ads">4. Ads (Google AdMob)</h2>
-        <p>Ads are shown by Google AdMob; ad data such as the advertising ID is processed and kept by Google (<a href="/privacy/#en-ads">section 6 of the privacy policy</a>). We don’t hold it, but you can:</p>
+        <h2 id="en-installation">4. Installation ID (Google Firebase Remote Config)</h2>
+        <p>The app reads one setting from Firebase, to learn whether ads are on. For this, Firebase creates a random <strong>installation ID</strong> (the Firebase installation ID) on your phone (<a href="/privacy/#en-analytics">section 8 of the privacy policy</a>). It does not contain your name or email.</p>
+        <p><strong>How to remove it:</strong> clear the app’s data or uninstall the app. Opening or installing the app again creates a new ID. Google deletes an old ID that has not been used for 270 days, and removes the data tied to a deleted ID within 180 days. As we cannot see which installation ID is yours, we cannot delete it one by one by email. Switching Analytics off does not remove this ID.</p>
+
+        <h2 id="en-ads">5. Ads (Google AdMob)</h2>
+        <p>Ads are currently switched off; while they are off, the app does not start AdMob. While they are on, Google AdMob shows them; ad data such as the advertising ID is processed and kept by Google (<a href="/privacy/#en-ads">section 6 of the privacy policy</a>). We don’t hold it, but you can:</p>
         <ul>
           <li><strong>Delete or reset your advertising ID:</strong> your phone’s <strong>Settings → Privacy → Ads → Delete advertising ID</strong> (or <strong>Reset advertising ID</strong>). On older Android versions: <strong>Settings → Google → Ads</strong>. Once it is deleted, apps see only zeros in its place.</li>
           <li><strong>Change your consent to personalized ads:</strong> in the European Economic Area, the United Kingdom and Switzerland, in the app under <strong>Settings → Privacy → Privacy options</strong>.</li>
           <li><strong>Use Google’s tools:</strong> <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a>, <a href="https://myaccount.google.com/data-and-privacy" rel="noopener">Google Account: Data &amp; privacy</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
         </ul>
 
-        <h2 id="en-summary">5. What is deleted and what is kept</h2>
+        <h2 id="en-summary">6. What is deleted and what is kept</h2>
         <ul>
           <li><strong>Your game data:</strong> deleted at once and completely when you clear the app’s data or uninstall it; we have no copy.</li>
           <li><strong>Your analytics data:</strong> deleted on request (we submit it within 30 days, Google deletes it within 63 days); otherwise deleted automatically: event data after 14 months, user-level data 14 months after your last activity.</li>
+          <li><strong>Your installation ID:</strong> removed from your phone when you clear the app’s data or uninstall it; Google deletes the old ID after 270 days without use, and the data tied to it within the next 180 days.</li>
           <li><strong>Purchases:</strong> kept by Google Play under your Google account; “Remove ads” can be restored.</li>
           <li><strong>Ad data:</strong> kept under Google’s own retention rules; you can delete your advertising ID on your phone.</li>
           <li><strong>Your email to us:</strong> used only to carry out your request, and not kept longer than needed once it is done.</li>
